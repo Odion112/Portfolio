@@ -10,12 +10,13 @@ function VideoBlock({ label, src, poster, alt, className = "" }) {
         src={src}
         poster={poster}
         aria-label={alt}
+        controls
         autoPlay
         muted
         loop
         playsInline
         preload="metadata"
-        className="h-auto w-full rounded-[20px] object-cover"
+        className="h-auto w-full object-cover"
       />
     </figure>
   );
