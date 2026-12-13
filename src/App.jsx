@@ -3,6 +3,7 @@ import { Routes, Route, useLocation } from "react-router-dom";
 import Home from "./pages/Home";
 import WorksPage from "./pages/WorksPage";
 import AmcaDetailsPage from "./pages/AmcaDetailsPage";
+import HomeFinderDetailsPage from "./pages/HomeFinderDetailsPage";
 
 // Scrolls to the top whenever the page changes
 function ScrollToTop() {
@@ -42,6 +43,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/works" element={<WorksPage />} />
    <Route path="/works/amca-ai" element={<AmcaDetailsPage />} />
+   <Route path="/works/homefinder" element={<HomeFinderDetailsPage />} />
       </Routes>
     </>
   );

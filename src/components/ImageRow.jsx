@@ -1,8 +1,8 @@
 function ImageRow({
   label,
   images = [],
-  imageHeight = 560,
-  gap = 24,
+  imageWidth = 380, // default width of each image in px
+  gap = 18,
   className = "",
 }) {
   return (
@@ -13,15 +13,18 @@ function ImageRow({
         </p>
       )}
 
-      <div className="max-w-full overflow-x-auto pb-4">
+      <div className="w-full max-w-full overflow-x-auto pb-4">
         <ul className="flex w-max" style={{ gap }}>
           {images.map((img, index) => (
-            <li key={index} className="shrink-0">
+            <li
+              key={index}
+              className="flex-none"
+              style={{ width: img.width ?? imageWidth }}
+            >
               <img
                 src={img.src}
                 alt={img.alt || ""}
-                style={{ height: imageHeight }}
-                className="w-auto max-w-none"
+                className="block h-auto w-full"
               />
             </li>
           ))}

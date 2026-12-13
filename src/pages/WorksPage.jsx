@@ -33,12 +33,12 @@ const defaultWorks = [
     href: "#",
   },
   {
-    id: "amca-2",
+    id: "homefinder",
     image: amcaImage,
-    imageAlt: "AMCA AI healthcare website on a tablet",
-    title: "AMCA AI - Healthcare Website Redesign",
-    tags: ["HealthTech", "Website redesign"],
-    href: "#",
+    imageAlt: "HomeFinder",
+    title: "HomeFinder - Find a place to rent without an agent",
+    tags: ["Real Estate", "PropTech"],
+    href: "/works/homefinder",
   },
   {
     id: "talentmatch-talent-2",
